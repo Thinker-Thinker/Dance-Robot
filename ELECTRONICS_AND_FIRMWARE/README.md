@@ -1,8 +1,3 @@
-Of course. You've created a fantastic set of diagnostic tools, and a good technical document should explain how and when to use them.
-
-This new `README.md` is designed to be the definitive guide for the `ELECTRONICS_AND_FIRMWARE` portion of your project. It is written for another engineer. It not only provides the final, working code but also explains the purpose of each test script you've included, turning your repository into a comprehensive toolkit for anyone who wants to build or debug this system.
-
----
 
 # Electronics, Firmware & Software Documentation
 **Project Paul: A Real-Time Animatronic Robot**
